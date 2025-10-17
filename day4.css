@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+
+/* shortcut - p:0 */
+
+.boxes{
+    width:30px;
+    height:30px;
+    background-color:
+     brown;
+    padding:20px;
+    margin: 20px;
+    border: 2px solid
+    darkcyan;
+}
+
+.box{
+    background-color:blue;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+
+}
+
+.image{
+    height: 100vh;
+    width: 100vw;
+    background-image: url("https://www.specfictionshop.com/cdn/shop/files/MAIN-DANTE_df3c517f-bad7-4f1f-8372-0121564c2886_2000x.png?v=1750888717");
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
